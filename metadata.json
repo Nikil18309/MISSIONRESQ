@@ -1,0 +1,8 @@
+{
+  "name": "AegisGeo Command — AI Disaster Assessment & Emergency Response",
+  "description": "Agentic AI disaster management command centre integrating satellite & UAV computer vision, before/after damage assessment, WGS84 georeferencing, interactive Leaflet mapping, and human-approved emergency response planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
